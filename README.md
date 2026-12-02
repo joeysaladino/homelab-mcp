@@ -75,7 +75,7 @@ The current transport is stdio, so the container is intended to be launched by
 an MCP client as its stdio subprocess. Build the image with:
 
 ```sh
-docker build -t homelab-mcp:dev .
+docker build --pull -t homelab-mcp:dev .
 ```
 
 Run it locally with credentials supplied at runtime and the editable config
